@@ -1,0 +1,802 @@
+[
+  {
+    "type": "ip",
+    "value": "101.96.200.56",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9fb1a6d10affcbdf"
+  },
+  {
+    "type": "ip",
+    "value": "102.210.82.20",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "063cbdebb3c9a18f"
+  },
+  {
+    "type": "ip",
+    "value": "103.147.14.125",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "16864db83752b0d6"
+  },
+  {
+    "type": "ip",
+    "value": "103.210.22.17",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "af9ed7649b7dc671"
+  },
+  {
+    "type": "ip",
+    "value": "103.228.36.205",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "409c4d528a5653bc"
+  },
+  {
+    "type": "ip",
+    "value": "103.24.212.42",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c60e418ea77a63d2"
+  },
+  {
+    "type": "ip",
+    "value": "103.61.122.197",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "7f25a7024dce74dc"
+  },
+  {
+    "type": "ip",
+    "value": "103.97.215.11",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "b31a0e6da0d97bf7"
+  },
+  {
+    "type": "ip",
+    "value": "104.155.110.106",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "0050ad78a9729afd"
+  },
+  {
+    "type": "ip",
+    "value": "104.155.127.59",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "de6474e916164c05"
+  },
+  {
+    "type": "ip",
+    "value": "104.155.94.32",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "54b8691c7c26c992"
+  },
+  {
+    "type": "ip",
+    "value": "104.168.68.12",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "93705d9c20dac543"
+  },
+  {
+    "type": "ip",
+    "value": "104.199.107.194",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "27b9efde29333fba"
+  },
+  {
+    "type": "ip",
+    "value": "104.199.19.60",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "4df745844c7a2951"
+  },
+  {
+    "type": "ip",
+    "value": "104.199.25.101",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "35f003dcac6da943"
+  },
+  {
+    "type": "ip",
+    "value": "104.199.47.35",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "b94a83ffaf3c8eb0"
+  },
+  {
+    "type": "ip",
+    "value": "104.199.5.111",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9ed4ed4a620c092f"
+  },
+  {
+    "type": "ip",
+    "value": "104.199.85.216",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "040f9022a8b34772"
+  },
+  {
+    "type": "ip",
+    "value": "106.13.107.71",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9d871021c42d3e6e"
+  },
+  {
+    "type": "ip",
+    "value": "107.175.212.220",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "91a3c91e1343419b"
+  },
+  {
+    "type": "ip",
+    "value": "107.189.24.77",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "4d5a6525e1636dd8"
+  },
+  {
+    "type": "ip",
+    "value": "109.122.217.21",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "f8851d7684c49f37"
+  },
+  {
+    "type": "ip",
+    "value": "112.185.143.13",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "00f67d19e575e684"
+  },
+  {
+    "type": "ip",
+    "value": "112.203.69.89",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "e8a359aff1adcc5c"
+  },
+  {
+    "type": "ip",
+    "value": "113.53.185.70",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "20aa75a13b7ed253"
+  },
+  {
+    "type": "ip",
+    "value": "115.140.161.61",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "78f5ab921f2f9e46"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.12.22",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "cf6c04436d9ea996"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.13.197",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9dc4963da78df950"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.145.122",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "452d9ca024d00052"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.146.125",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c5ab26677a8717c4"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.147.30",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "5ec27261d5e8536b"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.14.96",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "0a8f68184f9bea46"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.151.201",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "45b32745291d7b51"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.151.56",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "8f1fb9458b4c0982"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.151.7",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "aa514c2c006ca00c"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.152.206",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "dae4147f65bc39ab"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.155.229",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "2e31b8f785c293c3"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.155.45",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "feb798e618799f9e"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.159.155",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c6bc1af6125d65f1"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.159.204",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "7f3dddc2550f064d"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.18.220",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "a426b21d7a4dcf46"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.208.21",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "87b45b78cd2ed481"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.209.157",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "0a0aef106334aaa1"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.212.102",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "f6deebd613d51cb8"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.223.85",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "677316a18e9e38f9"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.9.216",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "836ef340df274b6b"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.168.200",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "061930a540cdf6ba"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.168.218",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "3041a9b8da841ddd"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.168.7",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "b99a5f6215031545"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.170.173",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "43f4782e8ebae0cc"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.170.9",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "2d12f0a8e1a7e074"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.170.93",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "fdb58d9068fa031f"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.170.99",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "715bcb2a5994d4fc"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.171.123",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "1c1349c9c18c8220"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.171.134",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "38dbb42d0d9cc418"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.171.245",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9c3dd15f50da04e9"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.172.116",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c20f6852a6b2eabb"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.172.119",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "418a15f1e5ce326b"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.172.203",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "eef2cf72555ea810"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.172.29",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "427ccf959d97eb11"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.173.23",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "87911d14f11a8274"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.174.167",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "5d5484c4aff49b11"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.174.238",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9250198665c1eb4b"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.175.167",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "31b34dcc8f35a183"
+  },
+  {
+    "type": "ip",
+    "value": "117.36.231.242",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "29f8d1d9b41171cb"
+  },
+  {
+    "type": "ip",
+    "value": "118.32.101.175",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "3f425fba8115c2a0"
+  },
+  {
+    "type": "ip",
+    "value": "119.8.150.112",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "6a54c2f0383b381c"
+  },
+  {
+    "type": "ip",
+    "value": "120.92.10.155",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9c10e61ed252726e"
+  },
+  {
+    "type": "ip",
+    "value": "121.123.141.251",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "945902776fb2aefe"
+  },
+  {
+    "type": "ip",
+    "value": "121.123.141.252",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "691a36cff06d7d75"
+  },
+  {
+    "type": "ip",
+    "value": "123.59.232.173",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "84808fd1d189b3c5"
+  },
+  {
+    "type": "ip",
+    "value": "124.123.125.62",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "11afd36f02cbab4f"
+  },
+  {
+    "type": "ip",
+    "value": "125.20.210.182",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "59d6132ef35d3cd5"
+  },
+  {
+    "type": "ip",
+    "value": "125.27.12.122",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "31927cf7799e7afb"
+  },
+  {
+    "type": "ip",
+    "value": "129.150.47.234",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "a4019ea46123f809"
+  },
+  {
+    "type": "ip",
+    "value": "130.110.250.40",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "5204f9d8a93d4a55"
+  },
+  {
+    "type": "ip",
+    "value": "130.12.180.27",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "047666b748d187d7"
+  },
+  {
+    "type": "ip",
+    "value": "130.211.54.242",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "648fe65784a4a618"
+  },
+  {
+    "type": "ip",
+    "value": "130.211.80.178",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "38b229bd777b98bd"
+  },
+  {
+    "type": "ip",
+    "value": "131.161.204.66",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "122238e0851ff458"
+  },
+  {
+    "type": "ip",
+    "value": "134.209.239.4",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "3c22ddb711ff2a24"
+  },
+  {
+    "type": "ip",
+    "value": "13.56.253.154",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "6c128ee579214d8b"
+  },
+  {
+    "type": "ip",
+    "value": "136.0.251.107",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "7a165e8488eed233"
+  },
+  {
+    "type": "ip",
+    "value": "136.107.226.157",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "e1339875ac143563"
+  },
+  {
+    "type": "ip",
+    "value": "136.117.199.185",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c81309877e203f29"
+  },
+  {
+    "type": "ip",
+    "value": "138.197.39.208",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "abca82f8232e5ed3"
+  },
+  {
+    "type": "ip",
+    "value": "138.2.102.66",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "ac3722e0b6beda40"
+  },
+  {
+    "type": "ip",
+    "value": "138.68.243.18",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "1a11153db5815f79"
+  },
+  {
+    "type": "ip",
+    "value": "138.68.40.82",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "d12ffa40e81046fa"
+  },
+  {
+    "type": "ip",
+    "value": "139.59.157.185",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "6895c61a051efb63"
+  },
+  {
+    "type": "ip",
+    "value": "139.59.41.158",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "cdc5d7cf054a9c8a"
+  },
+  {
+    "type": "ip",
+    "value": "139.59.46.86",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "523986c0018cc2cd"
+  },
+  {
+    "type": "ip",
+    "value": "14.18.114.170",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "6a9e9383a991425e"
+  },
+  {
+    "type": "ip",
+    "value": "142.93.103.244",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "37054ab8fdfadcaa"
+  },
+  {
+    "type": "ip",
+    "value": "144.2.91.96",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "91c7a0e5c8ceafca"
+  },
+  {
+    "type": "ip",
+    "value": "144.31.147.243",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c447456d31441c2a"
+  },
+  {
+    "type": "ip",
+    "value": "144.31.152.46",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "72ced91084b24ac9"
+  },
+  {
+    "type": "ip",
+    "value": "144.31.224.193",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "ad4e7c39023bd963"
+  },
+  {
+    "type": "ip",
+    "value": "144.48.8.86",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "273ad822fd7325b8"
+  },
+  {
+    "type": "ip",
+    "value": "146.148.10.183",
+    "source": "emerging_threats_rules",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "2e969123d59e7dc9"
+  }
+]

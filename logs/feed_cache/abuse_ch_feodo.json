@@ -1,0 +1,10 @@
+[
+  {
+    "type": "ip",
+    "value": "50.16.16.211",
+    "source": "abuse_ch_feodo",
+    "severity": "high",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "518209e4a9dc9030"
+  }
+]

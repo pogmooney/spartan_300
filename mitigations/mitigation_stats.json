@@ -1,0 +1,12 @@
+{
+  "BLOCK_IP": 1047,
+  "total": 3141,
+  "severity_high": 1503,
+  "DETECT": 1047,
+  "HUNT": 1047,
+  "severity_medium": 1638,
+  "unique_ips_blocked": 1047,
+  "unique_urls_blocked": 0,
+  "threats_processed": 1047,
+  "security_values_loaded": 880
+}

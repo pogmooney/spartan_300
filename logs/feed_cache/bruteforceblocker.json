@@ -1,0 +1,802 @@
+[
+  {
+    "type": "ip",
+    "value": "31.57.28.54",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "804f0f2d32f1420d"
+  },
+  {
+    "type": "ip",
+    "value": "69.12.83.216",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "f15771546fbae234"
+  },
+  {
+    "type": "ip",
+    "value": "91.92.42.88",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c3ce7c3c50012c32"
+  },
+  {
+    "type": "ip",
+    "value": "171.231.198.137",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "34ac3d631a164c29"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.172.116",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c20f6852a6b2eabb"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.155.45",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "feb798e618799f9e"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.159.204",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "7f3dddc2550f064d"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.170.173",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "43f4782e8ebae0cc"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.175.167",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "31b34dcc8f35a183"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.168.200",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "061930a540cdf6ba"
+  },
+  {
+    "type": "ip",
+    "value": "171.231.193.84",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "310a79935afc8724"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.1.226",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "e4c6fda3ed44a91c"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.174.167",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "5d5484c4aff49b11"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.3.46",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "45a5bc1a896ab468"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.147.30",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "5ec27261d5e8536b"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.5.73",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "d379f2458ab38514"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.41.68",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "1ea968e5a6721255"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.159.155",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c6bc1af6125d65f1"
+  },
+  {
+    "type": "ip",
+    "value": "94.159.98.224",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "8d5fb3f7043d2586"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.155.229",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "2e31b8f785c293c3"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.174.238",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9250198665c1eb4b"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.42.177",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "aef20b86b2ae178f"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.209.157",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "0a0aef106334aaa1"
+  },
+  {
+    "type": "ip",
+    "value": "171.243.149.209",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "654624b1be36aab1"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.170.93",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "fdb58d9068fa031f"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.171.245",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9c3dd15f50da04e9"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.44.185",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "622ce606a5a6de84"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.172.203",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "eef2cf72555ea810"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.7.61",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "baa39631b39ab341"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.1.116",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "fcaa3041745eb4b8"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.13.197",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9dc4963da78df950"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.145.122",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "452d9ca024d00052"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.170.9",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "2d12f0a8e1a7e074"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.172.119",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "418a15f1e5ce326b"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.14.96",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "0a8f68184f9bea46"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.4.30",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "b6c6a8490fa5710c"
+  },
+  {
+    "type": "ip",
+    "value": "171.231.195.165",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "88ca0e28069787d1"
+  },
+  {
+    "type": "ip",
+    "value": "171.243.150.172",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "47d1e3e1cfbdd4b3"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.1.69",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "cdf6c779a720cfbf"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.9.216",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "836ef340df274b6b"
+  },
+  {
+    "type": "ip",
+    "value": "171.231.198.171",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c94a96d80702411f"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.152.206",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "dae4147f65bc39ab"
+  },
+  {
+    "type": "ip",
+    "value": "171.243.148.154",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c6c6d9e5f6347370"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.173.23",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "87911d14f11a8274"
+  },
+  {
+    "type": "ip",
+    "value": "171.243.149.254",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "f5fe79422b7a0a33"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.12.22",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "cf6c04436d9ea996"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.172.29",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "427ccf959d97eb11"
+  },
+  {
+    "type": "ip",
+    "value": "171.231.198.152",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "f1b42d38c81e05b1"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.168.7",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "b99a5f6215031545"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.44.129",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "2ebd886c71c0b2cb"
+  },
+  {
+    "type": "ip",
+    "value": "171.243.149.139",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "7554cbae05db02eb"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.2.203",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "470cbfa70b8dc293"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.7.132",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "63db419f3c03f277"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.5.212",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "13fe4f8afbbfef3f"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.212.102",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "f6deebd613d51cb8"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.151.201",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "45b32745291d7b51"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.7.158",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "2fa97b7f2d665673"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.47.234",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "19602870fbc9759b"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.6.236",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "848868d1d278b12a"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.46.216",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "b71864f317d391d9"
+  },
+  {
+    "type": "ip",
+    "value": "171.231.186.56",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c362ae60f5506b73"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.6.126",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "4257135da09b983f"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.40.209",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "01d421cb33fb475b"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.146.125",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c5ab26677a8717c4"
+  },
+  {
+    "type": "ip",
+    "value": "171.231.191.213",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "05d7a2ce0de9500c"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.18.220",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "a426b21d7a4dcf46"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.41.148",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "c9f507d446ba3cf6"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.2.242",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "65a8490e1ba13efc"
+  },
+  {
+    "type": "ip",
+    "value": "171.231.199.189",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "536593554acf4005"
+  },
+  {
+    "type": "ip",
+    "value": "160.119.71.11",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "8f2fb642c0a0c94f"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.7.22",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "eb27062855ba65c5"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.208.21",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "87b45b78cd2ed481"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.168.218",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "3041a9b8da841ddd"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.6.50",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "a6d168d31ea6d585"
+  },
+  {
+    "type": "ip",
+    "value": "95.182.82.132",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "3de992d58946764b"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.6.37",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "1c963ca30a97d13a"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.1.70",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "17295def0b0c5e45"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.170.99",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "715bcb2a5994d4fc"
+  },
+  {
+    "type": "ip",
+    "value": "116.99.171.123",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "1c1349c9c18c8220"
+  },
+  {
+    "type": "ip",
+    "value": "116.110.154.109",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "14dc255a11527e3f"
+  },
+  {
+    "type": "ip",
+    "value": "27.79.4.89",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "3ee51e7cfd8e5b98"
+  },
+  {
+    "type": "ip",
+    "value": "176.65.139.203",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "50a93884bf343cd8"
+  },
+  {
+    "type": "ip",
+    "value": "31.56.228.191",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "cdd91518e13f550d"
+  },
+  {
+    "type": "ip",
+    "value": "107.189.24.77",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "4d5a6525e1636dd8"
+  },
+  {
+    "type": "ip",
+    "value": "54.193.126.13",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "6319bfdc9949c1fb"
+  },
+  {
+    "type": "ip",
+    "value": "50.7.136.106",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "2ce2b0d434c973ae"
+  },
+  {
+    "type": "ip",
+    "value": "171.243.149.78",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "92a73957e7918ed3"
+  },
+  {
+    "type": "ip",
+    "value": "160.119.249.227",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "201463aa47046bf8"
+  },
+  {
+    "type": "ip",
+    "value": "130.110.250.40",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "5204f9d8a93d4a55"
+  },
+  {
+    "type": "ip",
+    "value": "176.65.139.151",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "d0f0219aba86a1e8"
+  },
+  {
+    "type": "ip",
+    "value": "176.65.139.130",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "993550f013e7935d"
+  },
+  {
+    "type": "ip",
+    "value": "95.182.81.25",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "0800803d175697f5"
+  },
+  {
+    "type": "ip",
+    "value": "77.22.211.47",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "1830886132d33291"
+  },
+  {
+    "type": "ip",
+    "value": "35.92.64.216",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "ebda61272b017281"
+  },
+  {
+    "type": "ip",
+    "value": "157.20.215.123",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "863b5d8de5928fc7"
+  },
+  {
+    "type": "ip",
+    "value": "35.205.96.69",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "df6b9534a539e40f"
+  },
+  {
+    "type": "ip",
+    "value": "179.48.4.14",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "9f721b3cfd971019"
+  },
+  {
+    "type": "ip",
+    "value": "193.233.127.72",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "6175971e8b5cef42"
+  },
+  {
+    "type": "ip",
+    "value": "59.26.193.177",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "7706b8d78136f528"
+  },
+  {
+    "type": "ip",
+    "value": "34.14.26.70",
+    "source": "bruteforceblocker",
+    "severity": "medium",
+    "ingested_at": "2026-06-03T10:39:20.829528+00:00",
+    "hash": "efa63cd9bf0a65cf"
+  }
+]
