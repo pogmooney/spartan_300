@@ -1,0 +1,536 @@
+{
+  "generated_at": "2026-06-03T10:41:37.066616+00:00",
+  "total_files": 88,
+  "total_lines": 88000,
+  "expected_lines": 88000,
+  "files": {
+    "area_ai_ml_security_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_ai_ml_security_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_ai_ml_security_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_ai_ml_security_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_appsec_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_appsec_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_appsec_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_appsec_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_cloud_security_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_cloud_security_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_cloud_security_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_cloud_security_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_data_protection_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_data_protection_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_data_protection_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_data_protection_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_devsecops_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_devsecops_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_devsecops_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_devsecops_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_disaster_recovery_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_disaster_recovery_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_disaster_recovery_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_disaster_recovery_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_endpoint_security_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_endpoint_security_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_endpoint_security_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_endpoint_security_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_grc_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_grc_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_grc_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_grc_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_identity_access_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_identity_access_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_identity_access_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_identity_access_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_incident_response_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_incident_response_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_incident_response_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_incident_response_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_network_defense_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_network_defense_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_network_defense_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_network_defense_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_ot_ics_security_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_ot_ics_security_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_ot_ics_security_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_ot_ics_security_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_physical_security_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_physical_security_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_physical_security_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_physical_security_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_privacy_engineering_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_privacy_engineering_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_privacy_engineering_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_privacy_engineering_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_security_awareness_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_security_awareness_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_security_awareness_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_security_awareness_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_security_ops_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_security_ops_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_security_ops_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_security_ops_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_supply_chain_security_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_supply_chain_security_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_supply_chain_security_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_supply_chain_security_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_threat_intel_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_threat_intel_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_threat_intel_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_threat_intel_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_vuln_mgmt_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_vuln_mgmt_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_vuln_mgmt_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_vuln_mgmt_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_zero_trust_advanced": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_zero_trust_advanced.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "area_zero_trust_primary": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/area_zero_trust_primary.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_people_analysts": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_people_analysts.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_people_engineers": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_people_engineers.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_people_executives": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_people_executives.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_people_responders": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_people_responders.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_people_specialists": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_people_specialists.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_places_cloud": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_places_cloud.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_places_data_centers": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_places_data_centers.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_places_endpoints": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_places_endpoints.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_places_perimeter": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_places_perimeter.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_places_soc": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_places_soc.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_sentences_compliance": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_sentences_compliance.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_sentences_detection": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_sentences_detection.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_sentences_hunting": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_sentences_hunting.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_sentences_metrics": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_sentences_metrics.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_sentences_prevention": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_sentences_prevention.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_sentences_response": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_sentences_response.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_things_configs": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_things_configs.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_things_frameworks": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_things_frameworks.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_things_patches": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_things_patches.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_things_protocols": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_things_protocols.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_things_signatures": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_things_signatures.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "ctrl_things_tools": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/ctrl_things_tools.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_people_community": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_people_community.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_people_governance": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_people_governance.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_people_mentors": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_people_mentors.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_people_partners": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_people_partners.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_people_users": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_people_users.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_places_collaboration": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_places_collaboration.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_places_recovery": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_places_recovery.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_places_training": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_places_training.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_sentences_architecture": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_sentences_architecture.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_sentences_awareness": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_sentences_awareness.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_sentences_communication": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_sentences_communication.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_sentences_innovation": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_sentences_innovation.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_sentences_playbooks": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_sentences_playbooks.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_sentences_policies": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_sentences_policies.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_sentences_runbooks": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_sentences_runbooks.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_sentences_training": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_sentences_training.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_things_automation": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_things_automation.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_things_best_practices": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_things_best_practices.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_things_intel": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_things_intel.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_things_monitoring": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_things_monitoring.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_things_opensource": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_things_opensource.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "help_things_standards": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/help_things_standards.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "think_tank_ethics": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/think_tank_ethics.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "think_tank_future": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/think_tank_future.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "think_tank_policy": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/think_tank_policy.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    },
+    "think_tank_strategy": {
+      "path": "/Users/patrickbrycemooney/Spartans_300/data/think_tank_strategy.dat",
+      "values": 10,
+      "iterations": 100,
+      "lines": 1000
+    }
+  }
+}
